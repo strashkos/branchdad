@@ -1,0 +1,10 @@
+E:\hpk\progs\okr\branchdad\bin\Debug\branchdad.exe.config
+E:\hpk\progs\okr\branchdad\bin\Debug\branchdad.exe
+E:\hpk\progs\okr\branchdad\bin\Debug\branchdad.pdb
+E:\hpk\progs\okr\branchdad\obj\Debug\branchdad.csproj.AssemblyReference.cache
+E:\hpk\progs\okr\branchdad\obj\Debug\branchdad.Form1.resources
+E:\hpk\progs\okr\branchdad\obj\Debug\branchdad.Properties.Resources.resources
+E:\hpk\progs\okr\branchdad\obj\Debug\branchdad.csproj.GenerateResource.cache
+E:\hpk\progs\okr\branchdad\obj\Debug\branchdad.csproj.CoreCompileInputs.cache
+E:\hpk\progs\okr\branchdad\obj\Debug\branchdad.exe
+E:\hpk\progs\okr\branchdad\obj\Debug\branchdad.pdb
